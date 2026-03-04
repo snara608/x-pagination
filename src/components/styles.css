@@ -1,0 +1,49 @@
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+  }
+  
+  h2 {
+    margin: 20px 0;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  thead {
+    background-color: #0f9d58;
+    color: white;
+  }
+  
+  th,
+  td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  .pagination {
+    margin-top: 20px;
+  }
+  
+  button {
+    padding: 8px 15px;
+    margin: 0 5px;
+    border: none;
+    background-color: #0f9d58;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  button:hover {
+    opacity: 0.8;
+  }
+  
+  .page-number {
+    background-color: #0f9d58;
+    font-weight: bold;
+  }
+  
